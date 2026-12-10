@@ -1,7 +1,8 @@
-# AI黒電話 中継サーバー
+# 幽霊電話 中継サーバー
 
-古い黒電話（AI黒電話）を、Macを通して OpenAI のリアルタイム音声AIにつなぐためのプログラムです。
+古い黒電話（幽霊電話）を、Macを通して OpenAI のリアルタイム音声AIにつなぐためのプログラムです。
 
+- 製品ページ：<https://sixsamana.com/blackphone/>
 - 使い方の説明：<https://sixsamana.com/blackphone/manual.html>
 - かんたんスタートガイド：<https://sixsamana.com/blackphone/start.html>
 
@@ -11,7 +12,7 @@
 
 ```
 https://github.com/kurosawa6502/retro-ai-phone を ~/retro-phone-bridge にダウンロードして、
-AI黒電話の中継サーバーを私のMacで使えるようにしてください。
+幽霊電話の中継サーバーを私のMacで使えるようにしてください。
 ```
 
 Claude は、このリポジトリの `CLAUDE.md` を読んで、手順どおりに進めます。
