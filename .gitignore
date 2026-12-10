@@ -1,0 +1,10 @@
+.env
+__pycache__/
+.venv/
+*.pyc
+*.log
+serial-log.txt
+phone-log.txt
+bridge-log.txt
+data/config.yaml.bak*
+.DS_Store
