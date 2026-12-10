@@ -1,0 +1,14 @@
+# レトロAI電話 中継サーバー（OpenAI Realtime API）
+services:
+  retro-phone-bridge:
+    build: .
+    container_name: retro-phone-bridge
+    restart: always
+    env_file: .env
+    environment:
+      - TZ=Asia/Tokyo
+    ports:
+      - "8000:8000"
+      - "8003:8003"
+    volumes:
+      - ./data:/app/data

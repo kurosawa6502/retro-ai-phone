@@ -1,0 +1,5 @@
+# Macで直接動かす補助プログラム（monitor.py / call.py / serial_log.py）用
+aiohttp
+numpy
+sounddevice
+pyserial
